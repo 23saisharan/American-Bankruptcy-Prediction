@@ -45,7 +45,6 @@ Credit risk teams need early-warning signals for companies likely to default. Th
 
 `X16` is dropped during cleaning.
 
-> **Note:** add your data source and licence here (e.g. a Kaggle link). The CSV is not included in this repo unless you add it.
 
 ## Methodology
 
@@ -98,39 +97,13 @@ Z = 1.2·(WC/TA) + 1.4·(RE/TA) + 3.3·(EBIT/TA) + 0.6·(MV/TL) + 1.0·(Sales/TA
 ```
 .
 ├── credit_risk_monitoring___ML_prediction-6.ipynb   # Main analysis notebook
-├── american_bankruptcy.csv                          # Dataset (add your own copy)
+├── american_bankruptcy.csv                          # Dataset 
 ├── Overview.png                                     # Dataset overview charts
 ├── hist_by_outcome.png                              # Ratio distributions by outcome
 ├── box_by_outcome.png                               # Ratio boxplots by outcome
 └── README.md
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9+
-- Jupyter Notebook or JupyterLab
-
-### Installation
-
-```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-
-pip install pandas numpy matplotlib seaborn scikit-learn statsmodels jupyter
-```
-
-### Run
-
-1. Place `american_bankruptcy.csv` in the project root.
-2. Launch Jupyter and open the notebook:
-
-```bash
-jupyter notebook credit_risk_monitoring___ML_prediction-6.ipynb
-```
-
-3. Run all cells top to bottom.
 
 ## Results
 
@@ -150,16 +123,13 @@ Also consider embedding `Overview.png` and the confusion matrix:
 ## Limitations & Next Steps
 
 - **Class imbalance:** bankruptcies are rare, so accuracy alone is misleading. Prioritise recall, PR-AUC, and threshold tuning.
-- **Labelling:** companies can have several "failed" years; assigning only the final reporting year as `failed` (and earlier years as `alive`) would give a cleaner target.
-- **Missing and infinite values:** ratios with zero denominators are converted to `NaN`; a proper imputation strategy would let the model use more rows.
-- **Model scope:** only logistic regression is trained so far. Natural extensions are Random Forest, XGBoost/LightGBM, class weighting or SMOTE, and probability calibration.
-- **Time dimension:** a temporal split (train on earlier years, test on later ones) would better mimic real-world deployment.
+- **Labelling:** companies have years were they are not bankrupt and have good financials on paper but that is not considered as they are given a failed status labels across all years
+- **Model scope:** only logistic regression is trained so far. Next extensions are possibly adding LASSO and Ridge Penalties to the LR as well as exploring Random Forests, XGBoost/LightGBM, class weighting or SMOTE, and make sure probability reflect real-world probabilities
+
 - **Explainability:** add SHAP values or coefficient analysis to support credit decisions.
 
 ## Tech Stack
 
 Python · pandas · NumPy · scikit-learn · statsmodels · matplotlib · seaborn
 
-## Licence
 
-Add your preferred licence here (e.g. MIT).
