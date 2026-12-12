@@ -1,9 +1,7 @@
 # American-Bankruptcy-Prediction
-A Machine Learning Project analysing US companies that filed for bankruptcy and identify financial indicators of corporate failure.
+A Machine Learning Project analysing US companies from their annual financial statements that filed for bankruptcy and identify financial indicators of corporate failure.
 
-# Credit Risk Monitoring & Bankruptcy Prediction
-
-A machine learning project that predicts corporate bankruptcy for US public companies from their annual financial statements. The workflow covers data cleaning, financial ratio engineering, exploratory analysis, feature selection (VIF and Information Value), and a logistic regression model benchmarked against the classic **Altman Z-score**.
+The workflow covers data cleaning, financial ratio engineering, exploratory analysis, feature selection (VIF and Information Value), and a logistic regression model benchmarked against the classic **Altman Z-score**.
 
 ## Table of Contents
 
