@@ -132,4 +132,5 @@ Also consider embedding `Overview.png` and the confusion matrix:
 
 Python · pandas · NumPy · scikit-learn · statsmodels · matplotlib · seaborn
 
+## Credits 
 
